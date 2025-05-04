@@ -4,7 +4,7 @@ Sometimes you need a dummy webpage.
 
 # My special purpose domains / URLs
 
-* [[OneSec-dummy-page]]
+* [[OneSec_dummy_page]]
 
 
 
