@@ -1,4 +1,4 @@
-Why [[OneSec-dummy-page]]?
+Why [[OneSec dummy page]]?
 
 
 
