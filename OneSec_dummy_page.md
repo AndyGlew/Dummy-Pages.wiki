@@ -4,4 +4,4 @@ Dummy webpage for OneSec
 
 Go away? nothing happening here.
 
-See [[OneSec-dummy-page_Explanation]]
+See [[OneSec_dummy_page_EXPLANATION]]
