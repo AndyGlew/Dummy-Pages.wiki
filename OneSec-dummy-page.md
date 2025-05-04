@@ -1,8 +1,10 @@
 Dummy webpage for OneSec
 
-BRIEF: go away? nothing happening here.
+# BRIEF: 
 
-# Why
+Go away? nothing happening here.
+
+# DETAIL
 
 ... for when you want a OneSec intervention - journalling, breathing - without being attached to an app or webpage.
 
