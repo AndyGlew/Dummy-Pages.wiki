@@ -1,1 +1,1 @@
-[[I don't want a custom footer!]]
+.
