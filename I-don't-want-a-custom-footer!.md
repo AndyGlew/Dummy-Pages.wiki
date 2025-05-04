@@ -12,6 +12,7 @@ or this
 ![image](https://github.com/user-attachments/assets/172918d3-db98-4b5a-b70b-27f86db21b55)
 
 Hence:
+
 ![image](https://github.com/user-attachments/assets/83778ad5-5d51-4375-be1e-b000d034779e)
 
 It might be useful to have the footer be the URL when printed out - but in a web browser that is redundant with the address bar.
